@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orsus Facades – Internal Portal (Static Demo)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./config.js"></script>
+  <style>
+    .card { border-radius: 1rem; border: 1px solid #e5e7eb; background: white; }
+    .btn { border-radius: 1rem; padding: 0.5rem 1rem; border: 1px solid #e5e7eb; }
+    .btn-primary { background: white; }
+    .btn-secondary { background: #f8fafc; }
+    .shadow-sm { box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-white to-slate-50 text-slate-900">
+  <header class="sticky top-0 z-30 backdrop-blur bg-white/80 border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="font-semibold">Orsus Facades – Internal Tools</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#modules" class="hover:opacity-70" data-i18n="nav.modules">Modules</a>
+        <a href="#shortcuts" class="hover:opacity-70" data-i18n="nav.shortcuts">Shortcuts</a>
+        <a href="#integrations" class="hover:opacity-70" data-i18n="nav.integrations">Integrations</a>
+        <a href="#projects" class="hover:opacity-70" data-i18n="nav.projects">Projects</a>
+        <a href="#policies" class="hover:opacity-70" data-i18n="nav.policies">Policies</a>
+        <a href="#help" class="hover:opacity-70" data-i18n="nav.help">Help</a>
+        <a href="#contacts" class="hover:opacity-70" data-i18n="nav.contacts">Contacts</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <button id="langToggle" class="btn btn-secondary">DE</button>
+        <a id="openPortalTop" class="btn btn-primary" target="_blank" rel="noopener">Open portal</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl sm:text-5xl font-bold leading-tight mb-4" data-i18n="hero.title">Orsus Facades GmbH • HR, Time, Projects & Business Trips</h1>
+        <p class="text-lg text-slate-600 mb-6" data-i18n="hero.subtitle">Internal portal for our team: HR management, attendance, project time tracking, and travel & expenses – secure, EU-hosted, SSO-enabled.</p>
+        <div class="flex items-center gap-3 mb-6">
+          <span class="text-xs px-3 py-1 rounded-full border bg-white shadow-sm" data-i18n="badges.0">Internal use only</span>
+          <span class="text-xs px-3 py-1 rounded-full border bg-white shadow-sm" data-i18n="badges.1">DSGVO / GDPR</span>
+          <span class="text-xs px-3 py-1 rounded-full border bg-white shadow-sm" data-i18n="badges.2">Entra ID SSO</span>
+        </div>
+        <div class="flex gap-3">
+          <a id="openPortal" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="hero.ctaPrimary">Open portal</a>
+          <a id="viewDocs" class="btn btn-secondary" target="_blank" rel="noopener" data-i18n="hero.ctaSecondary">View docs</a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="card shadow-sm p-4"><div class="font-medium">HR</div><div class="text-sm text-slate-600">Profiles, onboarding, policies</div></div>
+        <div class="card shadow-sm p-4"><div class="font-medium">Time</div><div class="text-sm text-slate-600">Clock-in/out, absences</div></div>
+        <div class="card shadow-sm p-4"><div class="font-medium">Projects</div><div class="text-sm text-slate-600">Budgets, phases, billing</div></div>
+        <div class="card shadow-sm p-4"><div class="font-medium">Trips</div><div class="text-sm text-slate-600">Requests, per diems, OCR</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold mb-8" data-i18n="modules.title">Core modules</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card p-5 hover:shadow-md transition">
+          <div class="font-medium">HR Management</div>
+          <ul class="text-sm text-slate-600 list-disc ml-5 mt-2">
+            <li>Profiles & documents</li><li>On/Off-boarding</li><li>Policies & signatures</li>
+          </ul>
+        </div>
+        <div class="card p-5 hover:shadow-md transition">
+          <div class="font-medium">Time & Attendance</div>
+          <ul class="text-sm text-slate-600 list-disc ml-5 mt-2">
+            <li>Web/mobile clock-in</li><li>Absences & overtime</li><li>Payroll exports</li>
+          </ul>
+        </div>
+        <div class="card p-5 hover:shadow-md transition">
+          <div class="font-medium">Project Time-Tracking</div>
+          <ul class="text-sm text-slate-600 list-disc ml-5 mt-2">
+            <li>Projects, phases, codes</li><li>Budget vs. actual</li><li>Billable invoicing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shortcuts" class="py-14 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold mb-2" data-i18n="shortcuts.title">Quick shortcuts</h2>
+      <p class="text-slate-600 mb-8" data-i18n="shortcuts.subtitle">Frequent links for the Orsus team.</p>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4" id="shortcutGrid"></div>
+
+      <h3 class="text-xl font-semibold mt-10 mb-4" data-i18n="roles.title">Role shortcuts</h3>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="card p-5">
+          <div class="font-medium">Head of Design / PM</div>
+          <ul class="text-sm text-slate-600 list-disc ml-5 mt-2">
+            <li>Project Tracker</li><li>SharePoint</li><li>HRworks</li>
+          </ul>
+        </div>
+        <div class="card p-5">
+          <div class="font-medium">Logistics</div>
+          <ul class="text-sm text-slate-600 list-disc ml-5 mt-2">
+            <li>HRworks</li><li>DATEV Upload</li><li>SharePoint</li>
+          </ul>
+        </div>
+        <div class="card p-5">
+          <div class="font-medium">Estimation</div>
+          <ul class="text-sm text-slate-600 list-disc ml-5 mt-2">
+            <li>Project Tracker</li><li>SharePoint</li><li>Teams</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold mb-2" data-i18n="projects.title">Projects dashboard</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6" id="kpiGrid"></div>
+      <div class="mt-8 overflow-x-auto">
+        <table class="min-w-full text-sm" id="projectTable"></table>
+      </div>
+    </div>
+  </section>
+
+  <section id="policies" class="py-14 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold mb-2" data-i18n="policies.title">HR & company policies</h2>
+      <p class="text-slate-600 mb-6" data-i18n="policies.intro">Authoritative documents live on SharePoint. Always use the latest version.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" id="policyGrid"></div>
+    </div>
+  </section>
+
+  <section id="integrations" class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold mb-2" data-i18n="integrations.title">Integrations</h2>
+      <p class="text-slate-600 mb-8" data-i18n="integrations.subtitle">Connected with our stack.</p>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4" id="integrationsGrid"></div>
+    </div>
+  </section>
+
+  <section id="help" class="py-14 bg-slate-50">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold mb-8" data-i18n="help.title">Help & FAQs</h2>
+      <div class="grid md:grid-cols-2 gap-6" id="faqGrid"></div>
+    </div>
+  </section>
+
+  <section id="contacts" class="py-14 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold mb-2" data-i18n="contacts.title">Contacts</h2>
+      <p class="text-slate-600 mb-8" data-i18n="contacts.subtitle">Internal points of contact.</p>
+      <div class="grid md:grid-cols-2 gap-6" id="contactsGrid"></div>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-500 flex flex-col sm:flex-row justify-between gap-4">
+      <p>© <span id="year"></span> Orsus Facades GmbH – Internal Portal.</p>
+      <div class="flex gap-6">
+        <a id="privacyLink" target="_blank" rel="noopener">Privacy / DSGVO</a>
+        <a id="securityLink" target="_blank" rel="noopener">Security</a>
+        <a id="imprintLink" target="_blank" rel="noopener">Imprint (intern)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./strings.js"></script>
+  <script src="./demo.js"></script>
+</body>
+</html>
